@@ -26,6 +26,8 @@ Align new code with libraries and patterns already present in the tree before in
 - **Comments:** Explain non-obvious business or AI/prompt logic only; avoid narrating obvious code.
 - **Secrets:** Never hardcode API keys, tokens, or credentials; never commit `.env`.
 
+
+
 ## Git Conventions (Conventional Commits)
 
 Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages:
@@ -40,15 +42,17 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) for commit mess
 
 Common types:
 
-| Type       | Use for                                      |
-| ---------- | -------------------------------------------- |
-| `feat`     | New feature or capability                    |
-| `fix`      | Bug fix                                      |
-| `docs`     | Documentation only                           |
-| `style`    | Formatting, no logic change                  |
-| `refactor` | Code change without feat/fix                 |
-| `test`     | Tests                                        |
-| `chore`    | Tooling, deps, config                        |
+
+| Type       | Use for                      |
+| ---------- | ---------------------------- |
+| `feat`     | New feature or capability    |
+| `fix`      | Bug fix                      |
+| `docs`     | Documentation only           |
+| `style`    | Formatting, no logic change  |
+| `refactor` | Code change without feat/fix |
+| `test`     | Tests                        |
+| `chore`    | Tooling, deps, config        |
+
 
 Examples:
 
@@ -84,6 +88,8 @@ Create new top-level directories only when they improve clarity; update README a
 6. Prefer absolute paths in tool commands on this machine when documenting or scripting.
 7. For GitHub operations, use `gh` when the user asks for PRs or issues.
 
+
+
 ## Best Practices
 
 - **Security:** Validate inputs on boundaries; treat model output as untrusted when used in code or SQL.
@@ -92,3 +98,5 @@ Create new top-level directories only when they improve clarity; update README a
 - **Documentation:** Update README when setup or structure changes; link to `docs/` for deep dives.
 - **Reviews:** Small PRs with a clear summary and test plan are easier to merge.
 - **Environment:** Document required env vars in `.env.example` when introduced.
+- last updated for Flyrank Ai intership setup.
+
